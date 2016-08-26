@@ -1,0 +1,1 @@
+[Json Api Specification](http://jsonapi.org/)
