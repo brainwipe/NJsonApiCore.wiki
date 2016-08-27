@@ -4,9 +4,11 @@ These instructions are for building the nuget package.
 
 * Open `./NJsonApiCore.Web.MVC5.HelloWorld.sln`
   * Update nuget packages
+  * Update the version number in all the `AssemblyInfo.cs`
   * Select Release Build and build all. Close solution.
 * Open `./NJsonApiCore.Web.MVCCore.HelloWorld.sln`
   * Update nuget packages
+  * Update the version number in all the `AssemblyInfo.cs`
   * Select Release Build and build all. Close solution.
 * Open `./Package.nuspec`
   * Update the version number 
