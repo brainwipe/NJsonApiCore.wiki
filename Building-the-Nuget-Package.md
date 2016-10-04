@@ -22,4 +22,8 @@ These instructions are for building the nuget package.
 ## Release
 * Login to nuget.org and get your API Key
 * In command line type `nuget push NJsonApiCore.<version here>.nupkg <your key here>`
-* In GitHub, create a [Release](https://github.com/brainwipe/NJsonApiCore/releases)
+* In GitHub, create a [Release](https://github.com/brainwipe/NJsonApiCore/releases) with a link to the milestone.
+
+## Post Release
+* Create a new Milestone (if there isn't one)
+* Close old milestone
