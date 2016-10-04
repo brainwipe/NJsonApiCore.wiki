@@ -10,6 +10,7 @@ These instructions are for building the nuget package.
   * Update nuget packages
   * Update the version number in all the `AssemblyInfo.cs`
   * Select Release Build and build all. Close solution.
+  * Run the unit tests, ensure they pass and fix any failures.
 * Open `./Package.nuspec`
   * Update the version number 
   * Update Release note
