@@ -22,4 +22,4 @@ These instructions are for building the nuget package.
 ## Release
 * Login to nuget.org and get your API Key
 * In command line type `nuget push NJsonApiCore.<version here>.nupkg <your key here>`
-* Go back to GitHub and create a tag on the master branch for <version here>.
+* Go back to GitHub and create a tag on the master branch for `<version here>`.
